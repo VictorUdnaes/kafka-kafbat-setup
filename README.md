@@ -33,10 +33,11 @@ To open the Kafbat web interface in your browser:
 Or manually visit [http://localhost:8080/](http://localhost:8080/).
 
 ## Configuration
-- Kafka broker is exposed on port 9092 (host).
+- Kafka broker is exposed on port 9092 (host). When adding brokers to the Kafbat UI you need to use the internal port: 29092 since they use the same docker network.
 - Kafbat UI is exposed on port 8080 (host).
 - Kafka cluster is pre-configured for local development.
 
 ## Requirements
 - Docker & Docker Compose
 - macOS (for the provided scripts; adapt for other OS as needed)
+
