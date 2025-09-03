@@ -20,14 +20,14 @@ docker-compose up -d
 To open a shell inside the Kafka broker container:
 
 ```sh
-./scripts/enter-broker.sh
+sh scripts/enter-broker.sh
 ```
 
 ### 3. Open Kafbat UI
 To open the Kafbat web interface in your browser:
 
 ```sh
-./scripts/open-kafbat.sh
+sh scripts/open-kafbat.sh
 ```
 
 Or manually visit [http://localhost:8080/](http://localhost:8080/).
@@ -40,4 +40,5 @@ Or manually visit [http://localhost:8080/](http://localhost:8080/).
 ## Requirements
 - Docker & Docker Compose
 - macOS (for the provided scripts; adapt for other OS as needed)
+
 
